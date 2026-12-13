@@ -91,4 +91,60 @@ footer {
     }
 }
 
+/* Navigation improvement */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px;
+}
+
+nav a:hover {
+    color: #00d4ff;
+}
+
+/* Project button */
+
+#home a {
+    display: inline-block;
+    background-color: #00d4ff;
+    color: #14213d;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#home a:hover {
+    background-color: white;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 8px;
+    }
+}
+
 
